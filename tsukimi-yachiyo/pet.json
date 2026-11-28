@@ -1,0 +1,8 @@
+{
+  "id": "tsukimi-yachiyo",
+  "displayName": "月見ヤチヨ",
+  "description": "『超かぐや姫！』の月見ヤチヨをモチーフにした非公式のドット絵Pet。ノートPCで作業し、手を振り、ジャンプします。",
+  "spritesheetPath": "spritesheet.png",
+  "kind": "person",
+  "spriteVersionNumber": 2
+}
